@@ -1,0 +1,57 @@
+body {
+    margin: auto;
+    text-align: center;
+    width: 500px;
+}
+
+#convertor {
+color: white;
+display: flex;
+flex-direction: column;
+margin: auto;
+background-color: #6943FF;
+padding-bottom: 30px;
+align-items: center;
+}
+
+input {
+width: 100px;
+height: 80px;
+margin-bottom: 20px;
+border: 2px solid white;
+border-radius: 5px;
+background-color: #6943FF;
+font-size: 60px;
+font-weight: bold;
+color:  white;
+text-align: center;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+button{
+padding: 10px 25px;
+background-color: #FFFFFF;
+border: none;
+border-radius: 5px;
+}
+
+#display {
+background-color: #F4F4F4;
+display: block;
+text-align: center;
+padding: 10px 10px;
+}
+
+.output-disp{
+background-color: white;
+margin: 20px 10px;
+padding: 15px 10px;
+border-radius: 5px;
+color: #5A537B;
+font-weight: 600px;
+}
